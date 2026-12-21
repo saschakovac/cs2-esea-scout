@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+cache/
+demos/
+reports/
+scouting_reports/
+*.dem
+*.zst
+*.gz
+*.rar
+*.7z
+*.zip

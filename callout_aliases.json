@@ -1,0 +1,6 @@
+{
+  "_comment": "Custom team callout renames & optional custom 3D boxes per map. Used automatically by analyze_demos.py, antistrat_map.py, and export_callout_maps.py.",
+  "aliases": {},
+  "custom_boxes": {},
+  "lane_overrides": {}
+}
